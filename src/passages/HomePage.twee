@@ -1,1 +1,14 @@
+<!-- 游戏起始页面，用于读取玩家存档、开启新游戏和修改游戏全局设置 -->
 :: HomePage
+!欢迎来到海盗湾
+[[开始游戏->StartNewGame]]
+[[加载存档->LoadGame]]
+[[设定->GameSettings]]
+
+<!-- 开启新游戏页面，负责玩家捏脸，身份设定和游戏难度设定 -->
+:: StartNewGame
+[[返回->HomePage]]
+
+<!-- 加载玩家存档 -->
+:: LoadGame
+[[取消->HomePage]]
