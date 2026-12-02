@@ -1,0 +1,10 @@
+:: StoryTitle
+Lust Pirates
+
+:: StoryData
+{
+    "ifid": "677C4A2B-E01D-417E-B011-CC6EE6DD30B3",
+    "format": "SugarCube",
+    "format-version": "2.37.3",
+    "start": "HomePage"
+}
